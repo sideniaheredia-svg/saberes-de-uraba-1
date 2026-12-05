@@ -1,2 +1,4 @@
-# saberes-de-uraba-1
-repositorio digital saberes de uraba, para que nuestro trabajo siga vivo, institucion educativa coldesa amtercol 
+# SABERES DE URABA 
+Para que nuestro trabajo siga vivo
+Repositorio digital de la institución educativa coldesa amstercol
+TURBO ANTIOQUIA 
